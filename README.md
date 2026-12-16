@@ -129,6 +129,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 - Scheduling uses the [FSRS](https://github.com/open-spaced-repetition/free-spaced-repetition-scheduler) algorithm by the Open Spaced Repetition project, through its Python implementation [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs).
 
+## In production
+
+The engine was extracted from **[Greek Maestro](https://greekmaestro.learn4.eu/)**, a vocabulary trainer for the Greek A2 and B1 exams (Ελληνομάθεια and the University of Cyprus) for Russian speakers: 1,520 words for A2 and 1,948 for B1, ordered by the sections of the textbook «Κλικ στα ελληνικά». A word counts only when it is spelled correctly in Greek, from syllable tiles or on the keyboard; reviews follow FSRS, with reminders in Telegram. The full word lists are open without sign-up: [A2](https://greekmaestro.learn4.eu/slovar/a2), [B1](https://greekmaestro.learn4.eu/slovar/b1).
+
 ## License
 
 [MIT](LICENSE)
